@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "LeadmoadAdSDK",
-            url: "https://github.com/LimoAd-iOS/LeadmoadAdSDK/releases/download/1.2.10/LeadmoadAdSDK.xcframework.zip",
-            checksum: "2083b0a171e112af693689b57f6cc0b66ffb863c3f818c8d9b716ff718d13d29"
+            url: "https://github.com/LimoAd-iOS/LeadmoadAdSDK/releases/download/1.2.11/LeadmoadAdSDK.xcframework.zip",
+            checksum: "050bca61ab61c6cc7ab13a43c7cb05fb0b5090ca44b1488d6481eba4df81ade2"
         )
     ]
 )
